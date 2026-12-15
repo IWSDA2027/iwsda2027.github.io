@@ -8,16 +8,13 @@
 </head>
 <body>
 
-  <header class="site-header">
-    <div class="badge">IWSDA'2027 &bull; Chengdu, China</div>
-    <h1>IWSDA'2027</h1>
-    <h2>The 12th International Workshop on Signal Design and its Applications in Communications</h2>
-    <div class="meta">October 2027 (Exact Dates TBA) &bull; Chengdu, Sichuan, China</div>
-  </header>
-
-  <nav class="navbar">
-    <div class="nav-container">
-      <button class="nav-toggle" id="nav-toggle">&#9776; Menu</button>
+  <!-- Top Header with IWSDA'2027 Logo & Navigation -->
+  <header class="top-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo" aria-label="IWSDA 2027 Home">
+        <img src="assets/logo.svg" alt="IWSDA'2027 Chengdu Logo">
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu">&#9776;</button>
       <ul class="nav-links" id="nav-links">
         <li><a href="index.html" class="active">Welcome &amp; CFP</a></li>
         <li><a href="committees.html">Committees</a></li>
@@ -29,8 +26,81 @@
         <li><a href="chengdu.html">About Chengdu</a></li>
       </ul>
     </div>
-  </nav>
+  </header>
 
+  <!-- GoChengdu-Style Moving Hero Banner (One Photo at a Time) -->
+  <section class="hero-slider" id="hero-slider" aria-label="Chengdu and SWJTU Showcase">
+    <div class="slides-wrapper">
+
+      <!-- Slide 1: SWJTU Xipu Campus -->
+      <div class="slide active">
+        <div class="slide-bg" style="background-image: linear-gradient(135deg, #0f2c59, #1e427a), url('assets/images/xipu.jpg'); background-blend-mode: normal;"></div>
+        <div class="slide-caption"><strong>Southwest Jiaotong University (SWJTU)</strong> &mdash; Xipu Campus, Chengdu</div>
+      </div>
+
+      <!-- Slide 2: SWJTU Jiuli Campus -->
+      <div class="slide">
+        <div class="slide-bg" style="background-image: url('assets/images/jiuli.jpg');"></div>
+        <div class="slide-caption"><strong>Southwest Jiaotong University (SWJTU)</strong> &mdash; Jiuli Campus, Chengdu</div>
+      </div>
+
+      <!-- Slide 3: SWJTU Emei Campus -->
+      <div class="slide">
+        <div class="slide-bg" style="background-image: url('assets/images/emei.jpg');"></div>
+        <div class="slide-caption"><strong>Southwest Jiaotong University (SWJTU)</strong> &mdash; Emei Campus, Sichuan</div>
+      </div>
+
+      <!-- Slide 4: Chengdu IFS Hanging Panda -->
+      <div class="slide">
+        <div class="slide-bg" style="background-image: url('assets/images/ifs-panda.jpg');"></div>
+        <div class="slide-caption"><strong>Chengdu IFS</strong> &mdash; Iconic Climbing Giant Panda Landmark</div>
+      </div>
+
+      <!-- Slide 5: Giant Panda -->
+      <div class="slide">
+        <div class="slide-bg" style="background-image: url('assets/images/panda.jpg');"></div>
+        <div class="slide-caption"><strong>Chengdu Panda Base</strong> &mdash; Home of the Giant Panda</div>
+      </div>
+
+      <!-- Slide 6: Sichuan Opera -->
+      <div class="slide">
+        <div class="slide-bg" style="background-image: url('assets/images/sichuan-opera.jpg');"></div>
+        <div class="slide-caption"><strong>Sichuan Opera (Bian Lian)</strong> &mdash; Traditional Cultural Heritage of Chengdu</div>
+      </div>
+
+      <!-- Slide 7: Financial City Twin Towers -->
+      <div class="slide">
+        <div class="slide-bg" style="background-image: url('assets/images/twin-towers.jpg');"></div>
+        <div class="slide-caption"><strong>Chengdu Financial City</strong> &mdash; Tianfu Twin Towers Skyline</div>
+      </div>
+
+    </div>
+
+    <!-- Centered Conference Title Overlay -->
+    <div class="hero-overlay">
+      <div class="hero-badge">12th International Workshop &bull; IEEE Technically Co-Sponsored (Pending)</div>
+      <h1>IWSDA'2027</h1>
+      <p class="hero-subtitle">The 12th International Workshop on Signal Design and its Applications in Communications</p>
+      <div class="hero-meta">October 2027 (Exact Dates TBA) &bull; Chengdu, Sichuan, China</div>
+    </div>
+
+    <!-- Prev / Next Arrows -->
+    <button class="slider-arrow prev" id="slider-prev" aria-label="Previous Slide">&#10094;</button>
+    <button class="slider-arrow next" id="slider-next" aria-label="Next Slide">&#10095;</button>
+
+    <!-- Slide Indicator Dots -->
+    <div class="slider-dots" role="tablist" aria-label="Slide selector">
+      <button class="slider-dot active" aria-label="Slide 1: SWJTU Xipu Campus"></button>
+      <button class="slider-dot" aria-label="Slide 2: SWJTU Jiuli Campus"></button>
+      <button class="slider-dot" aria-label="Slide 3: SWJTU Emei Campus"></button>
+      <button class="slider-dot" aria-label="Slide 4: Chengdu IFS Hanging Panda"></button>
+      <button class="slider-dot" aria-label="Slide 5: Giant Panda"></button>
+      <button class="slider-dot" aria-label="Slide 6: Sichuan Opera"></button>
+      <button class="slider-dot" aria-label="Slide 7: Financial City Twin Towers"></button>
+    </div>
+  </section>
+
+  <!-- Main Content & Sidebar -->
   <main class="container">
     <section class="main-content">
       <article class="card">
@@ -85,7 +155,7 @@
       <article class="card">
         <h2>Organizers &amp; Technical Sponsors</h2>
         <ul>
-          <li><strong>Host Institution:</strong> Southwest Jiaotong University (SWJTU), Chengdu, China (TBD)</li>
+          <li><strong>Host Institution:</strong> Southwest Jiaotong University (SWJTU), Chengdu, China</li>
           <li><strong>Technical Co-Sponsors:</strong> IEEE Information Theory Society (ITSoc) / IEEE Chengdu Section (Pending Approval)</li>
         </ul>
       </article>
