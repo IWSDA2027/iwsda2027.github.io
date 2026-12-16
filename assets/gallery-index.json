@@ -1,0 +1,20 @@
+---
+layout: null
+---
+[
+{%- assign files = site.static_files | sort: 'path' -%}
+{%- assign comma = '' -%}
+{%- for item in files -%}
+  {%- assign prefix = item.path | slice: 0, 16 -%}
+  {%- if prefix == '/assets/gallery/' -%}
+    {%- assign filename = item.path | remove_first: '/assets/gallery/' -%}
+    {%- unless filename contains '/' -%}
+      {%- assign extension = item.extname | downcase -%}
+      {%- if extension == '.jpg' or extension == '.jpeg' or extension == '.png' or extension == '.webp' or extension == '.avif' -%}
+        {{ comma }}{{ filename | jsonify }}
+        {%- assign comma = ',' -%}
+      {%- endif -%}
+    {%- endunless -%}
+  {%- endif -%}
+{%- endfor -%}
+]
